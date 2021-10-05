@@ -1,5 +1,5 @@
 ###Instal panthomjs globally -g
-
+````
 yum list installed | grep "panthom" 
 yum list installed | grep "bz" 
 
@@ -22,6 +22,8 @@ $ phantomjs helloworld.js
 
 
 ````
+
+````
 cd ~/directory/   ##where node_modules is there
 
 mv node_modules junk/         ##remove node_modules     
@@ -32,3 +34,4 @@ sudo npm install phantomjs-prebuilt -g --force
 ###got error like permission denied, so change permision of panthomjs library /tmp/panthomjs
 
 
+````
