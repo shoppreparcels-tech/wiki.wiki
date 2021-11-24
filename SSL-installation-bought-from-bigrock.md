@@ -7,7 +7,7 @@ step 2: [cloudflare](https://dash.cloudflare.com/abcd32427dsahdkjsaaccountid/dom
 
 step 3: got to bigrock login
 
-buy ssl positive wildcard for *.domain.com [https://www.bigrock.in/comodo-ssl-certificate]
+buy ssl positive wildcard for *.domain.com [https://www.bigrock.in/](https://www.bigrock.in/comodo-ssl-certificate)
 
 
 
