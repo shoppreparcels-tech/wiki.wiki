@@ -1,5 +1,8 @@
-step 1 : generate domain.com.csr and domain.com.key file first from cloudflare (login > )
-https://dash.cloudflare.com/abcd32427dsahdkjsaaccountid/domain.com.com > SSL/TLS > origin server > Create certificate > selct option (Use my private key and CSR)
+step 1 : generate domain.com.csr and domain.com.key file in server copy that .csr and .key file somewhere 
+
+##use this csr file in cloudflare
+step 2: [cloudflare](https://dash.cloudflare.com/abcd32427dsahdkjsaaccountid/domain.com.com) (login > )
+ > SSL/TLS > origin server > Create certificate > selct option (Use my private key and CSR)  
 
 
 
