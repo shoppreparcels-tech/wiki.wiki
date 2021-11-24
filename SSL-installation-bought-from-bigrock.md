@@ -43,7 +43,7 @@ server {
 ````
 
 
-############[REFER HERE Doc.google.com](https://docs.google.com/document/d/1_fZYjQ5yFgKybxpuVgrhEM_Qr947ZGsDaeSkiBczMw4/edit)############
+[REFER HERE Doc.google.com](https://docs.google.com/document/d/1_fZYjQ5yFgKybxpuVgrhEM_Qr947ZGsDaeSkiBczMw4/edit)
 
 
 
